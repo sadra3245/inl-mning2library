@@ -1,0 +1,7 @@
+Använde mig av mvn compile. Den compilerar klasserna och lägger till dem i target/classes.
+Mvn test kör enhettester, unit tests
+mvn package tar koden som vi sist compilerade med compile och paketerar den till en format som .jar
+mvn site genererar hemsida eller webbplats som innehåller information om projektet. Det görs genom att skapa html filer
+some representerar våran projekt
+
+
